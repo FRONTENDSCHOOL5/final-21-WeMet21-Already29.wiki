@@ -1,4 +1,4 @@
-[6월 1일 목요일](https://github.com/FRONTENDSCHOOL5/final-21-/wiki/%F0%9F%93%9C-%ED%9A%8C%EC%9D%98%EB%A1%9D) 
+[6월 1일 목요일](https://github.com/FRONTENDSCHOOL5/final-21-/wiki/_Sidebar/_edit) 
 - 자기소개하기
 - 팀명 정하기
 21살에 만났는데 벌써 29이야 ..~ 
